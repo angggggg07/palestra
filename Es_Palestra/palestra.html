@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Abbonamento Palestra</title>
+</head>
+<body style="background-color:lightblue">
+  <form action="palestra.php" method="get">
+    <center>
+      <h1 style="font-size:40px;"><b>PALESTRA</b></h1>
+    </center>
+
+    <center>
+    
+      <label for="nome"><b>Nome:</b></label>
+      <input type="text" id="nome" name="nome" style="font-size:20px" required>
+      <br><br>
+
+      <label for="eta"><b>Età:</b></label>
+      <input type="text" id="eta" name="eta" style="font-size:20px" required>
+      <br><br>
+
+      <label for="frequenza"><b>Frequenza:</b></label>
+      <select id="frequenza" name="frequenza" style="font-size:20px" required>
+        <option value="Mensile">mensile</option>
+        <option value="bimestrale">bimestrale</option>
+        <option value="trimestrale">trimestrale</option>
+        <option value="annuale">annuale</option>
+      </select>
+      <br><br>
+
+      <button type="submit" style="font-size:20px">Conferma</button>
+    </form>
+
+  </center>
+</body>
+</html>
